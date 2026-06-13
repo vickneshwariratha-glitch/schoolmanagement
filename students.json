@@ -1,0 +1,53 @@
+{
+    "students":[
+                {
+                    "id":1,
+                    "name":"Alex Oohnson",
+                    "stud_id":"STU-24001",
+                    "class":"Grade 5-A",
+                    "guardian":"Michael Johnson",
+                    "status":"Active",
+                    "joined_date":"Oct 24,2023"
+                },
+                   {
+                    "id":2,
+                    "name":"Sarah u illiams",
+                    "stud_id":"STU-24002",
+                    "class":"Grade 6-B",
+                    "guardian":"Emma Williams",
+                    "status":"Inactive",
+                    "joined_date":"Oct 22,2023"
+                },
+                   {
+                    "id":3,
+                    "name":"David Chen",
+                    "stud_id":"STU-24003",
+                    "class":"Grade 4-A",
+                    "guardian":"Robert Chen",
+                    "status":"Active",
+                    "joined_date":"Oct 18,2023"
+                },
+                   {
+                    "id":4,
+                    "name":"Maya Patel",
+                    "stud_id":"STU-24004",
+                    "class":"Grade 7-C",
+                    "guardian":"sanjay Patel",
+                    "status":"Active",
+                    "joined_date":"Oct 15,2023"
+                },
+                   {
+                    "id":5,
+                    "name":"Lucas Silva",
+                    "stud_id":"STU-24005",
+                    "class":"Grade 5-A",
+                    "guardian":"Maria Silva",
+                    "status":"Active",
+                    "joined_date":"Oct 10,2023"
+                }
+
+    ]
+
+
+}
+    
